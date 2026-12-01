@@ -1,10 +1,14 @@
 ---
-title: "What Cat Litter Works in the Robotail C42?"
-description: Check the litter type and grain length for the UCAT C42, then use the manual’s MAX line illustration to refill without overfilling.
-pubDate: 2026-11-30
-tags: [Robotail, Cat Litter, Setup]
+title: What Cat Litter Works in the Robotail C42?
+description: Check the litter type and grain length for the UCAT C42, then use
+  the manual’s MAX line illustration to refill without overfilling.
+pubDate: 2026-12-01T10:10:43.572Z
+tags:
+  - Robotail
+  - Cat Litter
+  - Setup
 author: Robotail Editorial Team
-draft: true
+draft: false
 category: Product Guides
 cover: /images/products/c42-entry-scene.webp
 coverAlt: Robotail C42 automatic litter box in a home setting
@@ -13,6 +17,8 @@ sources:
   - https://m.media-amazon.com/images/I/B1uUA5iatfL.pdf
   - https://robotailpets.com/products/c42
 sourceVerifiedAt: 2026-11-27
+reviewNote: Approved batch 2026-11-30, confirmed 2026-11-27T09:35:06.196Z.
+  Product information is source-backed; not hands-on testing.
 ---
 
 If you are buying litter for a Robotail UCAT C42, check two things on the bag: **whether it clumps and how long the grains are**. The [UCAT C42 manual](https://robotailpets.com/pages/c42m) lists clumping litter with grains shorter than 15 mm (about 0.6 in). When you refill, stop below the MAX line shown in the [illustrated UCAT C42 manual](https://m.media-amazon.com/images/I/B1uUA5iatfL.pdf). The grain limit tells you what to buy. The fill line tells you how much to add.
