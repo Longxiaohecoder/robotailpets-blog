@@ -24,12 +24,13 @@ export async function publishNext({ root, now = new Date() }) {
   if (plan.requireApproval !== true) throw new Error('Human approval must be enabled');
   const history = readJSON('publication-history.json');
   const slot = publicationSlot(now, plan);
-  if (!slot.due) return { status: 'skipped', reason: 'Outside scheduled publishing window' };
   if (publicationDates(history, plan.timezone).includes(slot.date)) {
     return { status: 'skipped', reason: 'Already published for ' + slot.date };
   }
-  const approval = approvedCandidate(root, slot.date);
-  if (!approval) return { status: 'skipped', reason: 'Waiting for human approval or scheduled publication date' };
+  const approval = approvedCandidate(root, slot.date, { expeditedBefore: slot.due ? undefined : now });
+  if (!approval) {
+    return { status: 'skipped', reason: slot.due ? 'Waiting for human approval or scheduled publication date' : 'Outside scheduled publishing window' };
+  }
   if (approval.item.scheduledAt && now < new Date(approval.item.scheduledAt)) return {status:'skipped', reason:'Waiting for approved publication instant'};
   const target = path.join(root, 'blog/src/content/posts', approval.item.file);
   const post = readPost(target);
@@ -50,7 +51,8 @@ export async function publishNext({ root, now = new Date() }) {
   const entry = {
     date: slot.date, publishedAt: now.toISOString(), file: path.basename(target), title: post.metadata.title,
     batchId: approval.batch.id, approvedAt: approval.batch.approvedAt, scheduledFor: approval.item.scheduledFor,
-    timezone: plan.timezone, scheduledAt: approval.item.scheduledAt || publicationTime(approval.item.scheduledFor, plan)?.toISOString()
+    timezone: plan.timezone, scheduledAt: approval.item.scheduledAt || publicationTime(approval.item.scheduledFor, plan)?.toISOString(),
+    ...(approval.item.expeditedAt ? { expeditedAt: approval.item.expeditedAt } : {})
   };
   history.publications.push(entry);
   fs.writeFileSync(path.join(root, 'content/publication-history.json'), JSON.stringify(history, null, 2) + '\n');

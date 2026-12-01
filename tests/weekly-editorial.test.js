@@ -141,3 +141,21 @@ test('An explicit single-article week keeps the normal release gate and skips ot
   assert.equal((await publishNext({ root, now: monday9 })).file, 'one.md');
   assert.equal((await publishNext({ root, now: new Date('2026-10-20T01:00:00Z') })).status, 'skipped');
 });
+
+test('A confirmed missed article can be expedited without opening the publication window for other drafts', async t => {
+  const root = fixture(t);
+  prepare(root);
+  approve(root);
+  const early = new Date('2026-10-20T00:30:00Z');
+  assert.equal((await publishNext({ root, now: early })).status, 'skipped');
+  const statePath = path.join(root, 'content/editorial-batches.json');
+  const state = JSON.parse(fs.readFileSync(statePath));
+  state.batches[0].items[0].expeditedAt = early.toISOString();
+  fs.writeFileSync(statePath, JSON.stringify(state));
+  assert.equal((await publishNext({ root, now: new Date(+early - 1) })).status, 'skipped');
+  const publication = await publishNext({ root, now: early });
+  assert.equal(publication.file, 'one.md');
+  assert.equal(publication.expeditedAt, early.toISOString());
+  assert.equal((await publishNext({ root, now: new Date('2026-10-20T01:00:00Z') })).status, 'skipped');
+  assert.match(fs.readFileSync(path.join(root, 'blog/src/content/posts/two.md'), 'utf8'), /draft: true/);
+});

@@ -142,11 +142,12 @@ export function approveBatch({ root, id, confirmation, now = new Date() }) {
   fs.writeFileSync(jsonPath(root), JSON.stringify(state, null, 2) + '\n');
   return { status: 'approved', batch };
 }
-export function approvedCandidate(root, date) {
+export function approvedCandidate(root, date, { expeditedBefore } = {}) {
   const state = readBatches(root);
   const candidates = state.batches.filter(batch => batch.status === 'approved' && batch.approvedAt && batch.confirmation)
     .flatMap(batch => batch.items.map(item => ({ batch, item })))
     .filter(({ item }) => /^\d{4}-\d{2}-\d{2}$/.test(item.scheduledFor || '') && item.scheduledFor <= date)
+    .filter(({ item }) => !expeditedBefore || Date.parse(item.expeditedAt) <= expeditedBefore.getTime())
     .sort((a, b) => a.item.scheduledFor.localeCompare(b.item.scheduledFor));
   for (const candidate of candidates) {
     const { batch, item } = candidate;

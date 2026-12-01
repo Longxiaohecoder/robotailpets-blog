@@ -279,7 +279,9 @@
           "sha256": "7bff08be7aa09a53ac2cb73471cd074f5d78ef5017b6900a5cc6d1db179dd841",
           "scheduledFor": "2026-11-30",
           "scheduledTimezone": "America/New_York",
-          "scheduledAt": "2026-11-30T18:17:23.000Z"
+          "scheduledAt": "2026-11-30T18:17:23.000Z",
+          "expeditedAt": "2026-12-01T10:10:08.994Z",
+          "expeditedConfirmation": "能不能直接修改一下发布时间，马上发布"
         }
       ],
       "singleArticle": true,
