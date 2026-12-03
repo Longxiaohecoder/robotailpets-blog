@@ -24,6 +24,7 @@ test('the tagged C42 links get a reporting path without exposing query parameter
  const origin = 'https://auto-blog-system-omega.vercel.app';
  const article = origin + '/blog/2026-11-30-c42-litter-compatibility/';
  assert.equal(filter({type:'pageview',url:article+'?from=c42-product&email=private'}).url, article+'from-c42-product');
+ assert.equal(filter({type:'pageview',url:article+'?from=c42-manual'}).url, article+'from-c42-manual');
  assert.equal(filter({type:'pageview',url:article}).url, article);
  assert.equal(filter({type:'pageview',url:origin+'/blog/other/?from=c42-product'}).url, origin+'/blog/other/');
 });

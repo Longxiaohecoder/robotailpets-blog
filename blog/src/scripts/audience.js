@@ -28,11 +28,12 @@ export function startAudience(inject, env = globalThis) {
     if (internal() || optedOut()) return null;
     const url = new URL(event.url);
     if (url.hostname !== location.hostname) return null;
-    // Hobby analytics groups by path and drops query strings. Map only the known
-    // campaign to a synthetic reporting path; the public article URL stays the same.
-    if (url.searchParams.get('from') === 'c42-product'
+    // Hobby analytics groups by path and drops query strings. Known guide sources
+    // get a reporting path while the public article URL stays the same.
+    const source = url.searchParams.get('from');
+    if ((source === 'c42-product' || source === 'c42-manual')
       && /^\/blog\/(2026-11-13-c42-cleaning-dry-drum|2026-11-30-c42-litter-compatibility)\/?$/.test(url.pathname)) {
-      url.pathname = url.pathname.replace(/\/$/, '') + '/from-c42-product';
+      url.pathname = url.pathname.replace(/\/$/, '') + '/from-' + source;
     }
     url.search = ''; url.hash = '';
     return {...event,url:url.href};
