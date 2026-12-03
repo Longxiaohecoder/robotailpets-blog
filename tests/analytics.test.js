@@ -19,3 +19,11 @@ test('pageview URLs drop query and fragment; no foreign host can be counted',()=
  assert.equal(filter({type:'pageview',url:'https://auto-blog-system-omega.vercel.app/blog/post/?email=private#secret'}).url,'https://auto-blog-system-omega.vercel.app/blog/post/');
  assert.equal(filter({type:'pageview',url:'https://example.com/'}),null);
 });
+test('the tagged C42 links get a reporting path without exposing query parameters', () => {
+ const filter = run().calls[0].beforeSend;
+ const origin = 'https://auto-blog-system-omega.vercel.app';
+ const article = origin + '/blog/2026-11-30-c42-litter-compatibility/';
+ assert.equal(filter({type:'pageview',url:article+'?from=c42-product&email=private'}).url, article+'from-c42-product');
+ assert.equal(filter({type:'pageview',url:article}).url, article);
+ assert.equal(filter({type:'pageview',url:origin+'/blog/other/?from=c42-product'}).url, origin+'/blog/other/');
+});

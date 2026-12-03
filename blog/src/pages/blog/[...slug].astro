@@ -4,11 +4,15 @@ import PostLayout from '../../layouts/PostLayout.astro';
 import { topicOf, coverOf, readingTime } from '../../lib/journal';
 
 export async function getStaticPaths() {
+  const c42Guides = ['2026-11-13-c42-cleaning-dry-drum', '2026-11-30-c42-litter-compatibility'];
   const posts = await getCollection('posts', ({ data }) => !data.draft);
   return posts.map((post) => {
     const topic = topicOf(post);
     const tags = new Set(post.data.tags.map(tag => tag.toLowerCase()));
-    const related = posts.filter(candidate => candidate.slug !== post.slug && topicOf(candidate) === topic)
+    const companion = c42Guides.includes(post.slug)
+      ? posts.find(candidate => candidate.slug !== post.slug && c42Guides.includes(candidate.slug))
+      : undefined;
+    const related = posts.filter(candidate => candidate.slug !== post.slug && candidate !== companion && topicOf(candidate) === topic)
       .map(candidate => ({
         candidate,
         overlap: new Set(candidate.data.tags.map(tag => tag.toLowerCase()).filter(tag => tags.has(tag))).size,
@@ -18,17 +22,31 @@ export async function getStaticPaths() {
       .map(({ candidate }) => ({ title: candidate.data.title, href: '/blog/' + candidate.slug + '/' }));
     return {
       params: { slug: post.slug },
-      props: { post, related },
+      props: { post, related, companion },
     };
   });
 }
 
-const { post, related } = Astro.props;
+const { post, related, companion } = Astro.props;
 const { Content, headings } = await post.render();
+const c42Product = new URL('https://robotailpets.com/products/c42');
+c42Product.search = new URLSearchParams({
+  utm_source: 'robotail_journal', utm_medium: 'referral', utm_campaign: 'c42_guides',
+  utm_content: post.slug,
+}).toString();
 ---
 
 <PostLayout {...post.data} category={topicOf(post)} cover={coverOf(post)} minutes={readingTime(post.body)} headings={headings}>
   <Content />
+  {companion && (
+    <section aria-labelledby="c42-resources">
+      <h2 id="c42-resources">More help with your C42</h2>
+      <ul>
+        <li><a href={'/blog/' + companion.slug + '/'}>{companion.data.title}</a></li>
+        <li><a href={c42Product.href}>View the Robotail C42 product page</a></li>
+      </ul>
+    </section>
+  )}
   {related.length > 0 && (
     <section aria-labelledby="related-reading">
       <h2 id="related-reading">Related reading</h2>

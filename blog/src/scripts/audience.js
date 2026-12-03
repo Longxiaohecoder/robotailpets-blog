@@ -7,7 +7,8 @@ export function startAudience(inject, env = globalThis) {
   const internalKey = 'robotail-analytics-internal';
   const optoutKey = 'robotail-pageviews-optout';
   const params = new URLSearchParams(location.search);
-  if (params.get('robotail_internal') === '1') {
+  const teamTest = params.get('robotail_internal') === '1';
+  if (teamTest) {
     write(internalKey, '1'); params.delete('robotail_internal');
     history.replaceState(null, '', location.pathname + (params.size ? '?' + params : '') + location.hash);
   }
@@ -22,11 +23,17 @@ export function startAudience(inject, env = globalThis) {
   bind('[data-analytics-include]', () => set(internalKey,'0'));
   const status = document.querySelector('[data-analytics-status]');
   if (status) status.textContent = internal() ? 'This browser is excluded from page counts.' : privacy ? 'Your browser privacy signal is respected. Page counting is off.' : optedOut() ? 'Page counting is off in this browser.' : 'Cookieless page counting is on. No consent click is needed to read any story.';
-  if (location.pathname.startsWith('/analytics-settings') || internal() || privacy || optedOut()) return;
+  if (location.pathname.startsWith('/analytics-settings') || teamTest || internal() || privacy || optedOut()) return;
   inject({mode:'production',debug:false,beforeSend(event) {
     if (internal() || optedOut()) return null;
     const url = new URL(event.url);
     if (url.hostname !== location.hostname) return null;
+    // Hobby analytics groups by path and drops query strings. Map only the known
+    // campaign to a synthetic reporting path; the public article URL stays the same.
+    if (url.searchParams.get('from') === 'c42-product'
+      && /^\/blog\/(2026-11-13-c42-cleaning-dry-drum|2026-11-30-c42-litter-compatibility)\/?$/.test(url.pathname)) {
+      url.pathname = url.pathname.replace(/\/$/, '') + '/from-c42-product';
+    }
     url.search = ''; url.hash = '';
     return {...event,url:url.href};
   }});
