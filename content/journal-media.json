@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-12",
+  "updatedAt": "2026-12-03",
   "brandColor": {
     "pantone": "2725 C",
     "screenApproximation": "#685BC7",
@@ -724,6 +724,138 @@
         }
       ],
       "useNote": "Lifestyle cover or inline illustration. Pair with a corresponding original manufacturer photograph for model-specific product coverage."
+    },
+    {
+      "publicPath": "/images/journal/2026-12-03-lamplit-companionship.webp",
+      "width": 1536,
+      "height": 1024,
+      "origin": "AI-generated editorial lifestyle illustration",
+      "generatedAt": "2026-12-03",
+      "categories": [
+        "Cat-Friendly Homes",
+        "Life with Cats"
+      ],
+      "topics": [
+        "companionship",
+        "evening routine",
+        "shared spaces"
+      ],
+      "alt": "A gray-and-white cat sits beside a person reading by lamplight",
+      "generationMode": "Built-in image_gen",
+      "prompt": "Single independent wide landscape editorial blog cover (3:2 horizontal). Cinematic low-light photograph in a lived-in urban apartment, white-and-gray cat sits near a person reading on a couch, warmly lit with a table lamp, person's hands relaxed on book, natural anatomically correct details. One cat only, no dogs, no product or branded devices, no writing, logo, watermark, collage, border or typography. Safe editorial crop, avoid anatomy distortions. Save output 04-evening.",
+      "masterFile": "output/imagegen/library-2026-12-03/lamplit-companionship.png",
+      "masterSha256": "fb73aa1a67df7a550d397017424cc7dba2216acab44f91ca6a1caaa2f677015f",
+      "bytes": 194258,
+      "sha256": "5395ca6476811bbd2563fe8703b4e65c8be754252ef2e7bfd8c47c5beb708a09",
+      "variants": [
+        {
+          "width": 640,
+          "src": "/images/journal/2026-12-03-lamplit-companionship-640.webp",
+          "bytes": 55366,
+          "sha256": "89e5e38690f9a7f703f63d65b2c5adf12f779707ef8c70f9c71c99965a3e5c37"
+        },
+        {
+          "width": 960,
+          "src": "/images/journal/2026-12-03-lamplit-companionship-960.webp",
+          "bytes": 102306,
+          "sha256": "a7c01cefba094ac0b0c7c411c575d379640caab0488436d7bbba00602b34d386"
+        },
+        {
+          "width": 1536,
+          "src": "/images/journal/2026-12-03-lamplit-companionship.webp",
+          "bytes": 194258,
+          "sha256": "5395ca6476811bbd2563fe8703b4e65c8be754252ef2e7bfd8c47c5beb708a09"
+        }
+      ],
+      "useNote": "Generic indoor-cat editorial illustration; do not present as a customer photo, product or home-safety demonstration."
+    },
+    {
+      "publicPath": "/images/journal/2026-12-03-gouache-stair-landing.webp",
+      "width": 1536,
+      "height": 1024,
+      "origin": "AI-generated editorial lifestyle illustration",
+      "generatedAt": "2026-12-03",
+      "categories": [
+        "Cat-Friendly Homes",
+        "Life with Cats"
+      ],
+      "topics": [
+        "stairs",
+        "cat routes",
+        "quiet corners"
+      ],
+      "alt": "A tuxedo cat pauses on an indoor stair landing in a gouache illustration",
+      "generationMode": "Built-in image_gen",
+      "prompt": "Single independent wide landscape editorial blog cover (3:2 horizontal). Contemporary gouache editorial illustration with fine paper grain and naturalistic anatomy, tuxedo cat on indoor staircase landing in a cozy row house, warm cream and deep purple accent, elegant large shapes. One cat only, no dogs, no product or branded devices, no writing, logo, watermark, collage, border or typography. Safe editorial crop, avoid anatomy distortions. Save output 05-landing.",
+      "masterFile": "output/imagegen/library-2026-12-03/gouache-stair-landing.png",
+      "masterSha256": "666e7212d4a54eb27343c83802d53943208246c5963a303e6c34e7bda2b55c39",
+      "bytes": 332194,
+      "sha256": "5e70560b1d636fd4a5766a7a3720e66113b9f221349dad39a5165921a0e92742",
+      "variants": [
+        {
+          "width": 640,
+          "src": "/images/journal/2026-12-03-gouache-stair-landing-640.webp",
+          "bytes": 65666,
+          "sha256": "893b9ceb5e26ca36d8cc2fe5dd49d0a500a04d160b260e9c7472bc38327b5ec1"
+        },
+        {
+          "width": 960,
+          "src": "/images/journal/2026-12-03-gouache-stair-landing-960.webp",
+          "bytes": 141268,
+          "sha256": "42fe3c69ecee8df225169d3732bea254ec07c5308ba6f6782f77a85191d3a712"
+        },
+        {
+          "width": 1536,
+          "src": "/images/journal/2026-12-03-gouache-stair-landing.webp",
+          "bytes": 332194,
+          "sha256": "5e70560b1d636fd4a5766a7a3720e66113b9f221349dad39a5165921a0e92742"
+        }
+      ],
+      "useNote": "Generic indoor-cat editorial illustration; do not present as a customer photo, product or home-safety demonstration."
+    },
+    {
+      "publicPath": "/images/journal/2026-12-03-watercolor-kitchen-mat.webp",
+      "width": 1536,
+      "height": 1024,
+      "origin": "AI-generated editorial lifestyle illustration",
+      "generatedAt": "2026-12-03",
+      "categories": [
+        "Cat-Friendly Homes",
+        "Life with Cats"
+      ],
+      "topics": [
+        "kitchen",
+        "daily rhythm",
+        "resting spot"
+      ],
+      "alt": "A calico cat rests on a woven kitchen mat in a watercolor illustration",
+      "generationMode": "Built-in image_gen",
+      "prompt": "Single independent wide landscape editorial blog cover (3:2 horizontal). Soft watercolor and colored pencil illustration of a calico resting on a woven mat beside Shaker kitchen cabinetry, restrained lilac accents and soft morning light, convincing cat pose and domestic proportions. One cat only, no dogs, no product or branded devices, no writing, logo, watermark, collage, border or typography. Safe editorial crop, avoid anatomy distortions. Save output 06-kitchen.",
+      "masterFile": "output/imagegen/library-2026-12-03/watercolor-kitchen-mat.png",
+      "masterSha256": "5cf359d965b5f29eb12c87256691815bab2cccfb4975beb968c544cb3ef981dc",
+      "bytes": 337270,
+      "sha256": "1b0e82b3c631fcaa544a755e02738e2f81c37332db3aba895534c1341d828053",
+      "variants": [
+        {
+          "width": 640,
+          "src": "/images/journal/2026-12-03-watercolor-kitchen-mat-640.webp",
+          "bytes": 66022,
+          "sha256": "772bb11f0c67813e92b0fbb8e6a1cc2a4d29e32db400c77ab01dc0d54b25c475"
+        },
+        {
+          "width": 960,
+          "src": "/images/journal/2026-12-03-watercolor-kitchen-mat-960.webp",
+          "bytes": 140876,
+          "sha256": "984ef6b589b1215774884972063ee6ad940a53852ec157f83f7d62e9ce8d13e7"
+        },
+        {
+          "width": 1536,
+          "src": "/images/journal/2026-12-03-watercolor-kitchen-mat.webp",
+          "bytes": 337270,
+          "sha256": "1b0e82b3c631fcaa544a755e02738e2f81c37332db3aba895534c1341d828053"
+        }
+      ],
+      "useNote": "Generic indoor-cat editorial illustration; do not present as a customer photo, product or home-safety demonstration."
     }
   ]
 }

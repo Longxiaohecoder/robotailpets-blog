@@ -1,0 +1,166 @@
+{
+  "brand": "Robotail",
+  "verifiedAt": "2026-12-04",
+  "publicationWeek": "2026-12-07",
+  "sources": [
+    {
+      "url": "https://robotailpets.com/",
+      "title": "Robotail homepage",
+      "type": "official brand",
+      "checkedAt": "2026-12-04",
+      "method": "Web copy crawled on the check date",
+      "facts": [
+        "Official navigation links to Robotail products and model-specific user guides."
+      ]
+    },
+    {
+      "url": "https://robotailpets.com/collections/robotail",
+      "title": "Robotail product collection",
+      "type": "official brand",
+      "checkedAt": "2026-12-04",
+      "method": "Web copy crawled one day before check",
+      "facts": [
+        "Brand collection provides a catalog for automatic litter boxes and feeders."
+      ]
+    },
+    {
+      "url": "https://robotailpets.com/products/c32",
+      "title": "Robotail C32 product page",
+      "type": "official product",
+      "checkedAt": "2026-12-04",
+      "method": "Web copy crawled on the check date",
+      "facts": [
+        "Official product page identifies the C32 as an open-top model; stock and offers were not used."
+      ]
+    },
+    {
+      "url": "https://robotailpets.com/products/c42",
+      "title": "Robotail C42 product page",
+      "type": "official product",
+      "checkedAt": "2026-12-04",
+      "method": "Web copy crawled on the check date",
+      "facts": [
+        "Official product page identifies the C42 automatic litter box. No performance claim used."
+      ]
+    },
+    {
+      "url": "https://robotailpets.com/pages/c42m",
+      "title": "Robotail UCAT C42 User Manual",
+      "type": "official manual",
+      "checkedAt": "2026-12-04",
+      "method": "Web copy crawled one day before check",
+      "facts": [
+        "Manufacturer manual for the UCAT C42 model."
+      ]
+    },
+    {
+      "url": "https://robotailpets.com/products/f20",
+      "title": "Robotail F20 feeder product page",
+      "type": "official product",
+      "checkedAt": "2026-12-04",
+      "method": "Search result copy crawled about one week before check; direct web open unavailable",
+      "facts": [
+        "Search copy identifies the F20 with a removable washable tray. The manual takes precedence."
+      ]
+    },
+    {
+      "url": "https://robotailpets.com/pages/f20-user-guide",
+      "title": "F20 User Guide",
+      "type": "official guide",
+      "checkedAt": "2026-12-04",
+      "method": "Web copy crawled one day before check",
+      "facts": [
+        "The official guide provides a downloadable manufacturer PDF."
+      ]
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0707/2441/9802/files/f20_521.pdf?v=1785140856",
+      "title": "F20 Smart Dual-Temp Feeder manual",
+      "type": "official manual",
+      "checkedAt": "2026-12-04",
+      "method": "PDF indexed copy crawled on check date; English sections 2.1, food setup and sensor notes, 3.2 reviewed",
+      "facts": [
+        "Set up on a flat surface and keep both side vents clear.",
+        "Indoor placement guidance directs owners away from direct sun and carpet.",
+        "Disconnect external power and remove backup batteries before cleaning. Rinse and dry the removable tray and wipe the main unit with a soft dry cloth."
+      ]
+    },
+    {
+      "url": "https://www.amazon.com/dp/B0FRZZ12QV",
+      "title": "Robotail wet feeder US Amazon listing",
+      "type": "marketplace",
+      "checkedAt": "2026-12-04",
+      "method": "Read only from cached HTML crawled about four weeks earlier",
+      "facts": [
+        "The cached listing identifies a Robotail wet feeder; no current marketplace availability, configuration, price or safety claim inferred."
+      ]
+    },
+    {
+      "url": "https://www.cats.org.uk/help-and-advice/caring-for-your-cat/home-and-environment/moving-home-with-your-cat",
+      "title": "Moving House With a Cat",
+      "type": "independent cat welfare charity",
+      "checkedAt": "2026-12-04",
+      "method": "Web copy crawled on check date",
+      "facts": [
+        "Choose a quiet safe room at each address, keep familiar belongings available, notify the movers and allow exploration at the cat’s pace."
+      ]
+    },
+    {
+      "url": "https://www.cats.org.uk/help-and-advice/cat-behaviour/toileting",
+      "title": "Cats & Toileting",
+      "type": "independent cat welfare charity",
+      "checkedAt": "2026-12-04",
+      "method": "Web copy crawled on check date",
+      "facts": [
+        "Keep litter trays away from food and water."
+      ]
+    },
+    {
+      "url": "https://www.cats.org.uk/help-and-advice/caring-for-your-cat/cats-and-your-family/cats-and-children",
+      "title": "Cats and Children",
+      "type": "independent cat welfare charity",
+      "checkedAt": "2026-12-04",
+      "method": "Web copy crawled on check date",
+      "facts": [
+        "Supervise interactions, let the cat choose contact and provide a quiet retreat."
+      ]
+    },
+    {
+      "url": "https://www.cats.org.uk/help-and-advice/cat-behaviour/cats-and-play",
+      "title": "Cats and Play",
+      "type": "independent cat welfare charity",
+      "checkedAt": "2026-12-04",
+      "method": "Web copy crawled on check date",
+      "facts": [
+        "Interactive play can use a wand or fishing rod-style toy."
+      ]
+    }
+  ],
+  "unavailable": [
+    {
+      "url": "https://www.amazon.com/dp/B0G648Z6YL",
+      "checkedAt": "2026-12-04",
+      "error": "C32 Amazon product page inaccessible through web reader."
+    },
+    {
+      "url": "https://www.amazon.com/dp/B0H2YPTF68",
+      "checkedAt": "2026-12-04",
+      "error": "C42 Amazon product page inaccessible through web reader."
+    },
+    {
+      "url": "https://www.amazon.com/stores/SafeSmartRobotail/page/02F4D9D4-25BA-42B5-B8AC-524E49F49D3D",
+      "checkedAt": "2026-12-04",
+      "error": "Amazon storefront inaccessible through web reader."
+    },
+    {
+      "url": "https://www.amazon.com/dp/B0FRZZ12QV",
+      "checkedAt": "2026-12-04",
+      "error": "Only a roughly four-week-old cached copy was accessible; live listing data unverified."
+    },
+    {
+      "url": "https://robotailpets.com/products/f20",
+      "checkedAt": "2026-12-04",
+      "error": "Direct web open failed; an approximately one-week-old search copy and separate official manual were available."
+    }
+  ]
+}

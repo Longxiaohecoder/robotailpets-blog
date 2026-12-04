@@ -287,6 +287,45 @@
       "singleArticle": true,
       "approvedAt": "2026-11-27T09:35:06.196Z",
       "confirmation": "确认 2026-11-30 这一篇"
+    },
+    {
+      "id": "2026-12-07",
+      "status": "approved",
+      "preparedAt": "2026-12-04T07:03:07.811Z",
+      "researchFile": "content/research/2026-12-04.json",
+      "researchSha256": "520a8c9f9a67f84507bc1e6712d751c20b22ff634b724f3e0e10eac3a957eef3",
+      "reviewFile": "content/reviews/2026-12-07.md",
+      "items": [
+        {
+          "file": "2026-12-07-moving-day-safe-room.md",
+          "title": "Moving With a Cat? Set Up Two Safe Rooms Before You Pack",
+          "summary": "搬家时在新旧两处各准备一个安静房间，把熟悉的猫砂盆、垫子和食具单独打包，并安排好谁负责开关门。",
+          "sha256": "65bbc52fa3fe573d63f58422fd520767739f47edab45fb66c6dd7a9ca2dab64f",
+          "scheduledFor": "2026-12-07",
+          "scheduledTimezone": "America/New_York",
+          "scheduledAt": "2026-12-07T18:17:23.000Z"
+        },
+        {
+          "file": "2026-12-07-children-cat-house-rules.md",
+          "title": "Three House Rules That Teach Children to Give a Cat Space",
+          "summary": "用三条孩子能记住的规则保护猫咪的选择权：等猫主动靠近、猫离开就结束互动、让安静的休息点不受打扰。",
+          "sha256": "63f9d1d89cc51c42748f85469b2494cd4c8b7068f61b0b839a322bee5988010e",
+          "scheduledFor": "2026-12-08",
+          "scheduledTimezone": "America/New_York",
+          "scheduledAt": "2026-12-08T15:43:37.000Z"
+        },
+        {
+          "file": "2026-12-07-f20-feeder-placement.md",
+          "title": "Where to Put a Robotail F20 Wet Food Feeder",
+          "summary": "根据 F20 说明书选摆放位置，检查平整、两侧通风和日照，并在放粮前空盘试走一次拆洗路线。",
+          "sha256": "27f28558197c8fdcfe394760064ba2f8242c45ba65c3efd0fe5e0dd963982da8",
+          "scheduledFor": "2026-12-10",
+          "scheduledTimezone": "America/New_York",
+          "scheduledAt": "2026-12-10T17:26:41.000Z"
+        }
+      ],
+      "approvedAt": "2026-12-04T09:33:56.577Z",
+      "confirmation": "回复发稿，你先部署上去 自动发"
     }
   ]
 }
