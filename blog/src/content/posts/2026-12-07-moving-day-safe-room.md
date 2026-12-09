@@ -1,10 +1,14 @@
 ---
-title: "Moving With a Cat? Set Up Two Safe Rooms Before You Pack"
-description: "Choose one quiet room at each address, pack familiar essentials separately, and let your cat explore the new home at their own pace."
-pubDate: 2026-12-07
-tags: [Cat Care, Moving, Small Homes]
+title: Moving With a Cat? Set Up Two Safe Rooms Before You Pack
+description: Choose one quiet room at each address, pack familiar essentials
+  separately, and let your cat explore the new home at their own pace.
+pubDate: 2026-12-09T01:26:59.402Z
+tags:
+  - Cat Care
+  - Moving
+  - Small Homes
 author: Robotail Editorial Team
-draft: true
+draft: false
 category: Cat-Friendly Homes
 cover: /images/journal/2026-12-03-gouache-stair-landing.webp
 coverAlt: A tuxedo cat pauses on an indoor stair landing in a gouache illustration
@@ -12,6 +16,8 @@ sources:
   - https://www.cats.org.uk/help-and-advice/caring-for-your-cat/home-and-environment/moving-home-with-your-cat
   - https://www.cats.org.uk/help-and-advice/cat-behaviour/toileting
 sourceVerifiedAt: 2026-12-04
+reviewNote: Approved batch 2026-12-07, confirmed 2026-12-04T09:33:56.577Z.
+  Product information is source-backed; not hands-on testing.
 ---
 
 When you move with a cat, it helps to think of the old and new homes as two separate places that each need a quiet room. Your cat needs a place to wait while people carry boxes out, and a second place to settle while people carry boxes in. Choose both rooms before you start packing. The most useful room is often the one with the fewest reasons for someone to open the door.
