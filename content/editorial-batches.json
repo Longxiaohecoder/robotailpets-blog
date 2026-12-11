@@ -326,6 +326,46 @@
       ],
       "approvedAt": "2026-12-04T09:33:56.577Z",
       "confirmation": "回复发稿，你先部署上去 自动发"
+    },
+    {
+      "id": "2026-12-14",
+      "status": "approved",
+      "preparedAt": "2026-12-11T07:08:10.716Z",
+      "researchFile": "content/research/2026-12-11.json",
+      "researchSha256": "500aa5d77ebbe80ec741eac572e6768795647d02ef3c8cbf4c6cf49837c162b8",
+      "reviewFile": "content/reviews/2026-12-14.md",
+      "items": [
+        {
+          "file": "2026-12-14-christmas-tree-cat-routes.md",
+          "title": "Where to Put a Christmas Tree When You Live With a Cat",
+          "summary": "布置圣诞树前先看猫平时怎么走。给猫砂盆留出通道，处理好低处装饰、灯线和拆礼物留下的包装。",
+          "sha256": "80cb04f5c7c67e3acf9cb32035f6adfa17e833aacb68926f912f505163cdfa88",
+          "scheduledFor": "2026-12-17",
+          "scheduledTimezone": "America/New_York",
+          "scheduledAt": "2026-12-17T17:26:41.000Z"
+        },
+        {
+          "file": "2026-12-14-christmas-morning-cat-routines.md",
+          "title": "Christmas Morning With a Cat: Keep the First Hour Familiar",
+          "summary": "从圣诞早晨的一小时入手。提前分配喂食、换水和检查猫砂盆的任务，留出熟悉的安静休息处，让猫自己决定何时加入。",
+          "sha256": "191cc640c17d66caf1205b8b857785f6cffa3cf8b9aaae42c83190ad72c82ea6",
+          "scheduledFor": "2026-12-21",
+          "scheduledTimezone": "America/New_York",
+          "scheduledAt": "2026-12-21T18:17:23.000Z"
+        },
+        {
+          "file": "2026-12-14-f20-christmas-dinner-checklist.md",
+          "title": "Using the Robotail F20 on Christmas Day: A Wet-Food Checklist",
+          "summary": "假日用 F20 前，先用一顿熟悉的湿粮试跑，安排谁确认出餐、谁清洗餐盘，并准备平时用的碗作备用。",
+          "sha256": "3218f45341aba37cdae6c9a6d9a11f61fea8182e2ee220db79ab791199ff1127",
+          "scheduledFor": "2026-12-22",
+          "scheduledTimezone": "America/New_York",
+          "scheduledAt": "2026-12-22T15:43:37.000Z"
+        }
+      ],
+      "approvedAt": "2026-12-11T07:53:04.075Z",
+      "confirmation": "确认部署自动发送",
+      "scheduleAuthorization": "Place the confirmed Christmas batch in the candidate slots shown in its review, after the previously approved waiting articles."
     }
   ]
 }

@@ -1,0 +1,141 @@
+{
+  "brand": "Robotail",
+  "verifiedAt": "2026-12-11",
+  "publicationWeek": "2026-12-14",
+  "sources": [
+    {
+      "url": "https://robotailpets.com/",
+      "title": "Robotail homepage",
+      "type": "official brand",
+      "method": "Web copy crawled today",
+      "checkedAt": "2026-12-11",
+      "facts": [
+        "Links to product families and manufacturer guides."
+      ]
+    },
+    {
+      "url": "https://robotailpets.com/collections/robotail",
+      "title": "Robotail product collection",
+      "type": "official brand",
+      "method": "Web copy crawled last week",
+      "checkedAt": "2026-12-11",
+      "facts": [
+        "Collection lists Robotail automatic litter boxes and smart feeders."
+      ]
+    },
+    {
+      "url": "https://robotailpets.com/products/c32",
+      "title": "Robotail C32",
+      "type": "official product",
+      "method": "Web copy crawled yesterday",
+      "checkedAt": "2026-12-11",
+      "facts": [
+        "Identifies the C32 as an open-top automatic litter box."
+      ]
+    },
+    {
+      "url": "https://robotailpets.com/products/c42",
+      "title": "Robotail C42",
+      "type": "official product",
+      "method": "Web copy crawled today",
+      "checkedAt": "2026-12-11",
+      "facts": [
+        "Identifies the C42 self-cleaning litter box. Official brand image shows semi-open entrance."
+      ]
+    },
+    {
+      "url": "https://robotailpets.com/products/f20",
+      "title": "Robotail F20",
+      "type": "official product",
+      "method": "Web copy crawled today",
+      "checkedAt": "2026-12-11",
+      "facts": [
+        "Identifies the F20 as an automatic wet-food feeder with cooling. Article does not use a price or a blanket freshness claim."
+      ]
+    },
+    {
+      "url": "https://robotailpets.com/pages/f20-user-guide",
+      "title": "F20 User Guide",
+      "type": "official guide",
+      "method": "Web copy crawled two days ago",
+      "checkedAt": "2026-12-11",
+      "facts": [
+        "Provides access to the official manual."
+      ]
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0707/2441/9802/files/f20_521.pdf?v=1785140856",
+      "title": "F20 Smart Dual-Temp Feeder Manual",
+      "type": "official manual",
+      "method": "Manufacturer PDF indexed today; English sections 2.1 and 3.2 and fresh-food storage note checked",
+      "checkedAt": "2026-12-11",
+      "facts": [
+        "Flat placement and clear side vents.",
+        "Manual caps fresh-food storage at 24 hours.",
+        "Disconnect power and remove backup batteries before cleaning. Rinse and dry the tray and wipe the main unit with a soft, dry cloth."
+      ]
+    },
+    {
+      "url": "https://www.cats.org.uk/help-and-advice/caring-for-your-cat/home-and-environment/seasonal-advice/cats-at-christmas",
+      "title": "Cats at Christmas",
+      "type": "independent charity",
+      "method": "Web copy crawled today",
+      "checkedAt": "2026-12-11",
+      "facts": [
+        "Christmas decorations and cords can pose hazards. Keep human holiday food away and provide a quiet retreat."
+      ]
+    },
+    {
+      "url": "https://www.cats.org.uk/help-and-advice/cat-behaviour/cat-stress",
+      "title": "Spotting Signs of Cat Stress",
+      "type": "independent charity",
+      "method": "Web copy crawled today",
+      "checkedAt": "2026-12-11",
+      "facts": [
+        "Disruptions to routines and activity in the home can unsettle a cat."
+      ]
+    },
+    {
+      "url": "https://www.cats.org.uk/help-and-advice/cat-behaviour/toileting",
+      "title": "Cats and Toileting",
+      "type": "independent charity",
+      "method": "Web copy crawled today",
+      "checkedAt": "2026-12-11",
+      "facts": [
+        "Place litter trays in a quiet area away from food and water."
+      ]
+    },
+    {
+      "url": "https://www.amazon.com/dp/B0FRZZ12QV",
+      "title": "Robotail F20 Amazon US listing",
+      "type": "marketplace",
+      "method": "Cached HTML from last month; only shopping reference",
+      "checkedAt": "2026-12-11",
+      "facts": [
+        "Cached page identifies a Robotail wet-food feeder; live prices, offers and configurations were not used."
+      ]
+    }
+  ],
+  "unavailable": [
+    {
+      "url": "https://www.amazon.com/dp/B0G648Z6YL",
+      "error": "C32 Amazon US product page unavailable through the web reader.",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "url": "https://www.amazon.com/dp/B0H2YPTF68",
+      "error": "C42 Amazon US product page unavailable through the web reader.",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "url": "https://www.amazon.com/stores/SafeSmartRobotail/page/02F4D9D4-25BA-42B5-B8AC-524E49F49D3D",
+      "error": "Amazon brand store unavailable through the web reader.",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "url": "https://www.amazon.com/dp/B0FRZZ12QV",
+      "error": "Only cached HTML from last month was available. Live listing details were not verified.",
+      "checkedAt": "2026-12-11"
+    }
+  ]
+}

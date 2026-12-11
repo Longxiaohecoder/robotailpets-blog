@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-10",
   "brandColor": {
     "pantone": "2725 C",
     "screenApproximation": "#685BC7",
@@ -856,6 +856,183 @@
         }
       ],
       "useNote": "Generic indoor-cat editorial illustration; do not present as a customer photo, product or home-safety demonstration."
+    },
+    {
+      "id": "f20-family-breakfast",
+      "model": "F20",
+      "season": "Christmas",
+      "suggestedWeek": "2026-12-14",
+      "selection": "首选",
+      "topic": "圣诞早餐前的喂食节奏",
+      "alt": "A family sharing a quiet Christmas breakfast moment with a ginger cat beside an F20 feeder.",
+      "publicPath": "/images/journal/2026-12-10-christmas-f20-family-breakfast.webp",
+      "width": 1536,
+      "height": 1024,
+      "masterFile": "output/imagegen/library-2026-12-10-christmas/f20-family-breakfast.png",
+      "masterSha256": "af7e8a647d82057332791417728109ccfe0cd9abfbbe981368161cebb17179d7",
+      "variants": [
+        {
+          "width": 640,
+          "src": "/images/journal/2026-12-10-christmas-f20-family-breakfast-640.webp",
+          "bytes": 63630,
+          "sha256": "fd3f57be75e9b2f539ac5d03a7b7a169d1f009d4240b34a525239caabbc74fc6"
+        },
+        {
+          "width": 960,
+          "src": "/images/journal/2026-12-10-christmas-f20-family-breakfast-960.webp",
+          "bytes": 120350,
+          "sha256": "cad9fdf8ce884c6c10eaeb3a5d1481977ac5bb661dc6883d9251f865ceb241da"
+        },
+        {
+          "width": 1536,
+          "src": "/images/journal/2026-12-10-christmas-f20-family-breakfast.webp",
+          "bytes": 242050,
+          "sha256": "dc6803478c806e0ec5f12a171216e70f425176500c0e2e6947e9a62b95ca2dea"
+        }
+      ],
+      "generationMode": "Built-in image_gen",
+      "prompt": "Edit the first image, a Christmas family breakfast. Preserve the father, mother, daughter, whole orange tabby, and their candid eye contact exactly. Preserve the Christmas tree, warm kitchen and morning light. The single change is the white F20 appliance placement and scale: remove the oversized F20 from the right foreground cabinet top and reconstruct that oak surface as plain unobstructed wood. Place the exact original model shown in the second photo at realistic compact scale on the bare oak FLOOR on the open left side near the orange cat, shifted a little farther back and to the left of the cat, fully visible and separated from it. Footprint similar to a dinner plate, approximately comparable to seated cat's torso length. The official open symmetrical lid with centered hinge, original four EMPTY gray compartments and dark front sensor. Match shadow and perspective; four fitted compartments, no loose tray, do not change its shape. If additional floor area is required, slightly widen the camera framing without changing the people or cat. No text, smartphone, product contact or food. 3:2 horizontal. Keep everyone visible.",
+      "priorPrompt": "Generate one naturalistic 3:2 horizontal Robotail Christmas journal cover. Bright candid architectural photograph, a Filipino mother and father with their school-age child in a pale oak and ivory kitchen at Christmas breakfast, one ginger cat pauses beside them on the floor. Father smiles at the cat while the child sits at bench and mother sets a mug on table. Their gazes feel spontaneous. Christmas wreath through doorway, small accents of mulberry violet. The exact F20 open-lid product from the references sits naturally on bare oak near the edge of their breakfast area, four fitted compartments clean and empty. Keep symmetric original solid lid, centered rear hinge, front control and dark sensor. No food inside and nobody serves, holds or touches product. Supplied images are the official product identity references only. Keep original structural outline, geometry, controls and size. Use one individual product total. No product text overlays, stock watermarks, collage, staged presentation, dogs, duplicate cats, loose ribbon, exposed wires, lit candles, or cat handling by a child. Both family and cat must be visibly present. Make their quiet relationship the central story.",
+      "references": [
+        {
+          "label": "Robotail 官网 F20 产品图",
+          "url": "https://robotailpets.com/products/f20",
+          "image": "https://cdn.shopify.com/s/files/1/0707/2441/9802/files/1_2.jpg?v=1783398594",
+          "localReference": "/images/products/f20-product.jpg"
+        },
+        {
+          "label": "Robotail 官网 F20 产品图",
+          "url": "https://robotailpets.com/products/f20",
+          "image": "https://cdn.shopify.com/s/files/1/0707/2441/9802/files/1_eec0b70f-229e-4824-b9cb-01a3da0c3df8.jpg?v=1785135981",
+          "localReference": "/images/products/f20-routine.jpg"
+        }
+      ],
+      "useNote": "Generated holiday lifestyle illustration. For technical product details use the official original photography.",
+      "categories": [],
+      "topics": [
+        "Christmas",
+        "圣诞早餐前的喂食节奏"
+      ],
+      "origin": "AI-generated seasonal lifestyle illustration",
+      "generatedAt": "2026-12-10"
+    },
+    {
+      "id": "c42-quiet-room-guests",
+      "model": "C42",
+      "season": "Christmas",
+      "suggestedWeek": "2026-12-14",
+      "selection": "首选",
+      "topic": "节日客人来访时的猫咪安静空间",
+      "alt": "Two adults and a calm long-haired cat in a quiet side room, with the Robotail C42 on the floor.",
+      "publicPath": "/images/journal/2026-12-10-christmas-c42-quiet-room-guests.webp",
+      "width": 1536,
+      "height": 1024,
+      "masterFile": "output/imagegen/library-2026-12-10-christmas/c42-quiet-room-guests.png",
+      "masterSha256": "401cb1b4500c3e5068458dd85549a74cc81e618d5bb1d3f16c9206e72d05cc2f",
+      "variants": [
+        {
+          "width": 640,
+          "src": "/images/journal/2026-12-10-christmas-c42-quiet-room-guests-640.webp",
+          "bytes": 58782,
+          "sha256": "bd9995712834aefdbc3cc3b367f8490310867e1afdbd519f5f32ccb9e74de0ae"
+        },
+        {
+          "width": 960,
+          "src": "/images/journal/2026-12-10-christmas-c42-quiet-room-guests-960.webp",
+          "bytes": 118008,
+          "sha256": "e20c9d889b08d355631340e8459e01446fbf61b525f5aa632eb3d7ba4f5e2136"
+        },
+        {
+          "width": 1536,
+          "src": "/images/journal/2026-12-10-christmas-c42-quiet-room-guests.webp",
+          "bytes": 258064,
+          "sha256": "b50a973dfdd36933bce9f937df1cc7f137cc5729eef124a35d1082d7076ef787"
+        }
+      ],
+      "generationMode": "Built-in image_gen",
+      "prompt": "Generate one naturalistic 3:2 horizontal Robotail Christmas journal cover. Architectural editorial photo of a UK house at winter blue hour, a middle-aged Black couple sharing a quiet moment with their longhaired cream cat who is stretched out by a chair in a sage and oatmeal side room. In the distant adjoining room the lit Christmas tree is visible through an open doorway. C42 on bare plank floor in the foreground at real scale, separated by an obvious air gap from wall and furniture. Exact rounded rectangular aperture, dark unlit removable drum, body and OEM base like first reference, no extra bars or controls. Cat stays by the people, no person arranged around the product. Supplied images are the official product identity references only. Keep original structural outline, geometry, controls and size. Use one individual product total. No product text overlays, stock watermarks, collage, staged presentation, dogs, duplicate cats, loose ribbon, exposed wires, lit candles, or cat handling by a child. Both family and cat must be visibly present. Make their quiet relationship the central story.",
+      "priorPrompt": null,
+      "references": [
+        {
+          "label": "Robotail 官网 C42 产品图",
+          "url": "https://robotailpets.com/products/c42",
+          "image": "https://cdn.shopify.com/s/files/1/0707/2441/9802/files/6_b4148c48-7cbf-4072-bad6-9976ce2f33b1.webp?v=1768132032",
+          "localReference": "/images/products/c42-entry-scene.webp"
+        },
+        {
+          "label": "Robotail 官网 C42 产品图",
+          "url": "https://robotailpets.com/products/c42",
+          "image": "https://cdn.shopify.com/s/files/1/0707/2441/9802/files/1_4411b9b4-4511-4dfd-8c3a-32b3594f341f.jpg?v=1783405123",
+          "localReference": "/images/products/c42-product.jpg"
+        }
+      ],
+      "useNote": "Generated holiday lifestyle illustration. For technical product details use the official original photography.",
+      "categories": [],
+      "topics": [
+        "Christmas",
+        "节日客人来访时的猫咪安静空间"
+      ],
+      "origin": "AI-generated seasonal lifestyle illustration",
+      "generatedAt": "2026-12-10"
+    },
+    {
+      "id": "c32-clear-route",
+      "model": "C32",
+      "season": "Christmas",
+      "suggestedWeek": "2026-12-14",
+      "selection": "首选",
+      "topic": "圣诞布置下的猫咪通行路线",
+      "alt": "A father and teenager decorate a Christmas tree as their tuxedo cat walks along an open route near a C32.",
+      "publicPath": "/images/journal/2026-12-10-christmas-c32-clear-route.webp",
+      "width": 1536,
+      "height": 1024,
+      "masterFile": "output/imagegen/library-2026-12-10-christmas/c32-clear-route.png",
+      "masterSha256": "51b5ace295e6eebd0fe3fefd5f656a36f8bcb6fbf50e1a84945ce74f4ed22259",
+      "variants": [
+        {
+          "width": 640,
+          "src": "/images/journal/2026-12-10-christmas-c32-clear-route-640.webp",
+          "bytes": 62690,
+          "sha256": "baa8e5f0be6a93c6d028605b3288534302dfb14fcd0cd25e7430e8b53661b8da"
+        },
+        {
+          "width": 960,
+          "src": "/images/journal/2026-12-10-christmas-c32-clear-route-960.webp",
+          "bytes": 120512,
+          "sha256": "df8bd2c97673ec7af017cd6b7407285be5d1b247455a503fd67ac1bca9c0173c"
+        },
+        {
+          "width": 1536,
+          "src": "/images/journal/2026-12-10-christmas-c32-clear-route.webp",
+          "bytes": 256178,
+          "sha256": "991e046c87ada72ce0da4145297e91ec7612723958391857e097da77c9d0bd80"
+        }
+      ],
+      "generationMode": "Built-in image_gen",
+      "prompt": "Generate one naturalistic 3:2 horizontal Robotail Christmas journal cover. Natural bright wide interior photography, camera looking down a Nordic open plan sitting room. A father and teenage daughter are hanging paper ornaments on their Christmas tree across the room, briefly watching their tuxedo cat walk along a clear unobstructed path, no toys on floor. The same manufacturer C32 is an understated detail on one side of the route on level wooden floor, not blocking the passage, recognizable low open white rectangle, silver gray straight comb rake, original translucent ridged waste cover, front controls facing camera. Show original camera side, keep product at realistic scale and no dome. Supplied images are the official product identity references only. Keep original structural outline, geometry, controls and size. Use one individual product total. No product text overlays, stock watermarks, collage, staged presentation, dogs, duplicate cats, loose ribbon, exposed wires, lit candles, or cat handling by a child. Both family and cat must be visibly present. Make their quiet relationship the central story.",
+      "priorPrompt": null,
+      "references": [
+        {
+          "label": "Robotail 官网 C32 产品图",
+          "url": "https://robotailpets.com/products/c32",
+          "image": "https://cdn.shopify.com/s/files/1/0707/2441/9802/files/1_be3faaa4-923c-45e6-a3fb-d72727c2bfcf.jpg?v=1783405121",
+          "localReference": "/images/products/c32-product.jpg"
+        },
+        {
+          "label": "Robotail 官网 C32 产品图",
+          "url": "https://robotailpets.com/products/c32",
+          "image": "https://cdn.shopify.com/s/files/1/0707/2441/9802/files/2_00099dc3-eb9a-4bd6-8ffa-3a1a6e164dc2.jpg?v=1785219388",
+          "localReference": "/images/products/c32-open-top.jpg"
+        }
+      ],
+      "useNote": "Generated holiday lifestyle illustration. For technical product details use the official original photography.",
+      "categories": [],
+      "topics": [
+        "Christmas",
+        "圣诞布置下的猫咪通行路线"
+      ],
+      "origin": "AI-generated seasonal lifestyle illustration",
+      "generatedAt": "2026-12-10"
     }
   ]
 }
