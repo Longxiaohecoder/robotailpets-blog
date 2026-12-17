@@ -1,10 +1,14 @@
 ---
-title: "Three House Rules That Teach Children to Give a Cat Space"
-description: "Give children a few simple ways to notice when a cat wants contact, stop when the cat walks away, and respect a quiet retreat."
-pubDate: 2026-12-07
-tags: [Cat Care, Family, Indoor Cats]
+title: Three House Rules That Teach Children to Give a Cat Space
+description: Give children a few simple ways to notice when a cat wants contact,
+  stop when the cat walks away, and respect a quiet retreat.
+pubDate: 2026-12-17T21:25:29.757Z
+tags:
+  - Cat Care
+  - Family
+  - Indoor Cats
 author: Robotail Editorial Team
-draft: true
+draft: false
 category: Life with Cats
 cover: /images/journal/2026-12-03-lamplit-companionship.webp
 coverAlt: A gray-and-white cat sits beside a person reading by lamplight
@@ -12,6 +16,8 @@ sources:
   - https://www.cats.org.uk/help-and-advice/caring-for-your-cat/cats-and-your-family/cats-and-children
   - https://www.cats.org.uk/help-and-advice/cat-behaviour/cats-and-play
 sourceVerifiedAt: 2026-12-04
+reviewNote: Approved batch 2026-12-07, confirmed 2026-12-04T09:33:56.577Z.
+  Product information is source-backed; not hands-on testing.
 ---
 
 A child who wants to be kind to a cat needs something more concrete than “be gentle.” Give them a rule they can act on while an adult is there: wait for the cat to approach, stop when the cat leaves, and give the cat a place where a conversation or game cannot follow. The aim is to make the rules easy to repeat when the room is busy.
