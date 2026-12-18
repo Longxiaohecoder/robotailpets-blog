@@ -366,6 +366,46 @@
       "approvedAt": "2026-12-11T07:53:04.075Z",
       "confirmation": "确认部署自动发送",
       "scheduleAuthorization": "Place the confirmed Christmas batch in the candidate slots shown in its review, after the previously approved waiting articles."
+    },
+    {
+      "id": "2026-12-21",
+      "status": "approved",
+      "preparedAt": "2026-12-18T07:01:56.226Z",
+      "researchFile": "content/research/2026-12-18.json",
+      "researchSha256": "9db5698bd5fa900571a6181a27d1d6065b28b1e7f773c557148893b58345429e",
+      "reviewFile": "content/reviews/2026-12-21.md",
+      "items": [
+        {
+          "file": "2026-12-21-new-year-fireworks-cat-room.md",
+          "title": "New Year's Eve Fireworks: Set Up a Quiet Room Your Cat Can Choose",
+          "summary": "跨年烟花开始前，把猫熟悉的藏身处和通行路线准备好，让它自己决定什么时候躲起来或出来。",
+          "sha256": "e42ec70184397b6cebb5cf0eae55954178bb0c4194eee781bd18fc000c02c597",
+          "scheduledFor": "2026-12-29",
+          "scheduledTimezone": "America/New_York",
+          "scheduledAt": "2026-12-29T15:43:37.000Z"
+        },
+        {
+          "file": "2026-12-21-reset-cat-routine-after-visitors.md",
+          "title": "After the Holidays, Put Your Cat's Day Back Together One Habit at a Time",
+          "summary": "假日访客离开后，先恢复熟悉的喂食时间和通道，再慢慢收回临时布置，让猫按自己的节奏回到日常。",
+          "sha256": "a3bc20b59fcafc88a10ef88f3bd5d8cad5c3ad5343a5d21818d8f2e5afcef765",
+          "scheduledFor": "2026-12-31",
+          "scheduledTimezone": "America/New_York",
+          "scheduledAt": "2026-12-31T17:26:41.000Z"
+        },
+        {
+          "file": "2026-12-21-c32-cleaning-wash-wipe.md",
+          "title": "How to Clean the Robotail C32: What to Wash and What to Wipe",
+          "summary": "按 UCAT C32 原厂说明书区分能清洗的部件和只能擦拭的电气底座，并给洗过的部件留出晾干空间。",
+          "sha256": "27fc71dd36c510f15433bedf123470e5558eecd4755cd4dde5ea506ef2447907",
+          "scheduledFor": "2027-01-04",
+          "scheduledTimezone": "America/New_York",
+          "scheduledAt": "2027-01-04T18:17:23.000Z"
+        }
+      ],
+      "approvedAt": "2026-12-18T07:06:36.713Z",
+      "confirmation": "确认",
+      "scheduleAuthorization": "Use the three candidate dates presented for the confirmed 2026-12-21 batch, after the four older approved drafts."
     }
   ]
 }

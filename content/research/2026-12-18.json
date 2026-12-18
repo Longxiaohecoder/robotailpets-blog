@@ -1,0 +1,146 @@
+{
+  "brand": "Robotail",
+  "verifiedAt": "2026-12-18",
+  "publicationWeek": "2026-12-21",
+  "sources": [
+    {
+      "url": "https://robotailpets.com/",
+      "title": "Robotail home",
+      "type": "official",
+      "method": "Indexed today",
+      "checkedAt": "2026-12-18",
+      "facts": [
+        "Brand homepage presents Robotail cat care products and guides."
+      ]
+    },
+    {
+      "url": "https://robotailpets.com/collections/robotail",
+      "title": "Robotail collection",
+      "type": "official",
+      "method": "Indexed two weeks earlier",
+      "checkedAt": "2026-12-18",
+      "facts": [
+        "Brand collection is a product browse entry."
+      ]
+    },
+    {
+      "url": "https://robotailpets.com/products/c32",
+      "title": "Robotail C32",
+      "type": "official",
+      "method": "Indexed yesterday",
+      "checkedAt": "2026-12-18",
+      "facts": [
+        "C32 is the open-top model shown in the product photography."
+      ]
+    },
+    {
+      "url": "https://robotailpets.com/products/c42",
+      "title": "Robotail C42",
+      "type": "official",
+      "method": "Indexed yesterday",
+      "checkedAt": "2026-12-18",
+      "facts": [
+        "C42 product page identifies the model shown in official brand photography."
+      ]
+    },
+    {
+      "url": "https://robotailpets.com/pages/e3",
+      "title": "Robotail UCAT C32 User Manual",
+      "type": "official manual",
+      "method": "Indexed today, cleaning section reviewed",
+      "checkedAt": "2026-12-18",
+      "facts": [
+        "Disconnect power and start with device in its initial position.",
+        "Washable components named in the manual are the rake, litter bin and waste bin. Wipe the powered base and drive units with a damp cloth, without directly washing them.",
+        "The cleaning section describes using a damp cloth or soft brush on the rake."
+      ]
+    },
+    {
+      "url": "https://robotailpets.com/pages/f20-user-guide",
+      "title": "F20 User Guide",
+      "type": "official guide",
+      "method": "Indexed three days earlier",
+      "checkedAt": "2026-12-18",
+      "facts": [
+        "Guide supplies a downloadable manufacturer manual."
+      ]
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0707/2441/9802/files/f20_521.pdf?v=1785140856",
+      "title": "F20 manufacturer manual",
+      "type": "official manual",
+      "method": "PDF indexed yesterday",
+      "checkedAt": "2026-12-18",
+      "facts": [
+        "Reviewed maintenance directions; the removable tray is separately handled for cleaning."
+      ]
+    },
+    {
+      "url": "https://www.cats.org.uk/help-and-advice/caring-for-your-cat/home-and-environment/seasonal-advice/fireworks",
+      "title": "Cats and Fireworks",
+      "type": "independent charity",
+      "method": "Indexed today",
+      "checkedAt": "2026-12-18",
+      "facts": [
+        "Prepare a familiar retreat, keep cats safely indoors during fireworks and use curtains to limit flashes."
+      ]
+    },
+    {
+      "url": "https://www.cats.org.uk/help-and-advice/cat-behaviour/cats-hiding",
+      "title": "Cats Hiding",
+      "type": "independent charity",
+      "method": "Indexed today",
+      "checkedAt": "2026-12-18",
+      "facts": [
+        "Hiding can be a way to cope with stress, including fireworks."
+      ]
+    },
+    {
+      "url": "https://www.cats.org.uk/help-and-advice/cat-behaviour/cat-stress",
+      "title": "Spotting Signs of Cat Stress",
+      "type": "independent charity",
+      "method": "Indexed today",
+      "checkedAt": "2026-12-18",
+      "facts": [
+        "Changes and activity in a household can cause stress."
+      ]
+    },
+    {
+      "url": "https://www.amazon.com/dp/B0FRZZ12QV",
+      "title": "Robotail F20 Amazon listing",
+      "type": "marketplace",
+      "method": "Only cached HTML from last month",
+      "checkedAt": "2026-12-18",
+      "facts": [
+        "Cached listing identifies a Robotail automatic wet feeder. No live claims used."
+      ]
+    }
+  ],
+  "unavailable": [
+    {
+      "url": "https://robotailpets.com/products/f20",
+      "error": "Product page inaccessible through reader; official F20 guide and PDF available.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "url": "https://www.amazon.com/dp/B0G648Z6YL",
+      "error": "C32 listing inaccessible through reader.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "url": "https://www.amazon.com/dp/B0H2YPTF68",
+      "error": "C42 listing inaccessible through reader.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "url": "https://www.amazon.com/dp/B0FRZZ12QV",
+      "error": "Only cached HTML available; live listing not verified.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "url": "https://www.amazon.com/stores/SafeSmartRobotail/page/02F4D9D4-25BA-42B5-B8AC-524E49F49D3D",
+      "error": "Amazon brand store inaccessible through reader.",
+      "checkedAt": "2026-12-18"
+    }
+  ]
+}
