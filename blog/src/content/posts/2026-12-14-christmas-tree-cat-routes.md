@@ -1,18 +1,25 @@
 ---
-title: "Where to Put a Christmas Tree When You Live With a Cat"
-description: "Choose a steady spot for the Christmas tree while preserving your cat’s usual walking routes and access to the litter tray."
-pubDate: 2026-12-14
-tags: [Christmas, Cat Care, Small Homes]
+title: Where to Put a Christmas Tree When You Live With a Cat
+description: Choose a steady spot for the Christmas tree while preserving your
+  cat’s usual walking routes and access to the litter tray.
+pubDate: 2026-12-22T21:01:10.755Z
+tags:
+  - Christmas
+  - Cat Care
+  - Small Homes
 author: Robotail Editorial Team
-draft: true
+draft: false
 category: Cat-Friendly Homes
 cover: /images/journal/2026-12-10-christmas-c32-clear-route.webp
-coverAlt: Two family members decorate a Christmas tree as their cat walks along an open route near a Robotail C32
+coverAlt: Two family members decorate a Christmas tree as their cat walks along
+  an open route near a Robotail C32
 sources:
   - https://www.cats.org.uk/help-and-advice/caring-for-your-cat/home-and-environment/seasonal-advice/cats-at-christmas
   - https://www.cats.org.uk/help-and-advice/cat-behaviour/toileting
   - https://robotailpets.com/products/c32
 sourceVerifiedAt: 2026-12-11
+reviewNote: Approved batch 2026-12-14, confirmed 2026-12-11T07:53:04.075Z.
+  Product information is source-backed; not hands-on testing.
 ---
 
 Before you choose a spot for the Christmas tree, watch your cat cross the room on an ordinary day. Notice how they get from their favorite seat to the litter tray, where they turn a corner and which route they use when the room gets busy. A tree can fit the floor plan and still make one of those trips awkward. An empty corner with a clear approach is often easier to share than a corner that turns a familiar route into a narrow squeeze.
