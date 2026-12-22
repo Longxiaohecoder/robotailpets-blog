@@ -1,10 +1,14 @@
 ---
-title: "Where to Put a Robotail F20 Wet Food Feeder"
-description: "Choose a level indoor spot for the F20, keep both side vents clear, and leave room to lift out the tray."
-pubDate: 2026-12-07
-tags: [Robotail, Wet Food, Setup]
+title: Where to Put a Robotail F20 Wet Food Feeder
+description: Choose a level indoor spot for the F20, keep both side vents clear,
+  and leave room to lift out the tray.
+pubDate: 2026-12-22T00:39:03.775Z
+tags:
+  - Robotail
+  - Wet Food
+  - Setup
 author: Robotail Editorial Team
-draft: true
+draft: false
 category: Product Guides
 cover: /images/journal/2026-12-03-watercolor-kitchen-mat.webp
 coverAlt: A calico cat rests on a woven kitchen mat in a watercolor illustration
@@ -12,6 +16,8 @@ sources:
   - https://robotailpets.com/pages/f20-user-guide
   - https://cdn.shopify.com/s/files/1/0707/2441/9802/files/f20_521.pdf?v=1785140856
 sourceVerifiedAt: 2026-12-04
+reviewNote: Approved batch 2026-12-07, confirmed 2026-12-04T09:33:56.577Z.
+  Product information is source-backed; not hands-on testing.
 ---
 
 Set up the Robotail F20 where you can reach both side vents, lift the food tray out and carry it to a sink. A tight gap beside a cabinet may look tidy when the feeder is empty. It can be awkward every day once you need to refill and clean it. The simplest placement test is to walk through those steps before putting food in the tray.
