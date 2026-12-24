@@ -1,18 +1,25 @@
 ---
 title: "Christmas Morning With a Cat: Keep the First Hour Familiar"
-description: "Give your cat a familiar start to Christmas morning while the people in your home open gifts, cook and change their usual schedule."
-pubDate: 2026-12-14
-tags: [Christmas, Indoor Cats, Daily Routines]
+description: Give your cat a familiar start to Christmas morning while the
+  people in your home open gifts, cook and change their usual schedule.
+pubDate: 2026-12-24T22:05:50.491Z
+tags:
+  - Christmas
+  - Indoor Cats
+  - Daily Routines
 author: Robotail Editorial Team
-draft: true
+draft: false
 category: Life with Cats
 cover: /images/journal/2026-12-10-christmas-c42-quiet-room-guests.webp
-coverAlt: Two adults spend time with a long-haired cat in a quiet room with their C42 and a Christmas tree visible next door
+coverAlt: Two adults spend time with a long-haired cat in a quiet room with
+  their C42 and a Christmas tree visible next door
 sources:
   - https://www.cats.org.uk/help-and-advice/caring-for-your-cat/home-and-environment/seasonal-advice/cats-at-christmas
   - https://www.cats.org.uk/help-and-advice/cat-behaviour/cat-stress
   - https://robotailpets.com/products/c42
 sourceVerifiedAt: 2026-12-11
+reviewNote: Approved batch 2026-12-14, confirmed 2026-12-11T07:53:04.075Z.
+  Product information is source-backed; not hands-on testing.
 ---
 
 Christmas morning can change several small parts of a cat's day at once. Breakfast happens in a different order. People use rooms they usually leave quiet. The route to a favorite window fills with boxes. A little planning the night before can keep the first hour familiar while everyone else is doing something special.
