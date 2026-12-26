@@ -406,6 +406,46 @@
       "approvedAt": "2026-12-18T07:06:36.713Z",
       "confirmation": "确认",
       "scheduleAuthorization": "Use the three candidate dates presented for the confirmed 2026-12-21 batch, after the four older approved drafts."
+    },
+    {
+      "id": "2026-12-28",
+      "status": "approved",
+      "preparedAt": "2026-12-25T07:06:38.438Z",
+      "researchFile": "content/research/2026-12-25.json",
+      "researchSha256": "5faf5ec18f42cc0323cb6f229009244c9b06fdaabc50a65c7919279e241edfe1",
+      "reviewFile": "content/reviews/2026-12-28.md",
+      "items": [
+        {
+          "file": "2026-12-28-senior-cat-litter-box-access.md",
+          "title": "Where to Put a Litter Box When Your Older Cat Avoids Stairs",
+          "summary": "老猫还能上楼，为什么仍要在楼下放猫砂盆？从常睡的位置出发，检查转弯、入口和回程，区分敞顶与低入口。",
+          "sha256": "125c048e2617f18a36792d5faa1cfafe473e94e4eed8281bf1396f829da24025",
+          "scheduledFor": "2027-01-05",
+          "scheduledTimezone": "America/New_York",
+          "scheduledAt": "2027-01-05T15:43:37.000Z"
+        },
+        {
+          "file": "2026-12-28-cats-stealing-food.md",
+          "title": "One Cat Keeps Eating the Other’s Food. What Happens After the First Bowl Is Empty?",
+          "summary": "两只碗都空了，可能只有一只猫吃饱。用一顿有人照看的饭识别抢食，判断分区、定时和识别身份各能解决什么。",
+          "sha256": "a8e0ddb970e812995db8697736f3bf2aac03ce8da29d32afc481f3f92f955d2b",
+          "scheduledFor": "2027-01-07",
+          "scheduledTimezone": "America/New_York",
+          "scheduledAt": "2027-01-07T17:26:41.000Z"
+        },
+        {
+          "file": "2026-12-28-f20-wifi-pairing.md",
+          "title": "Robotail F20 Won’t Connect to Wi-Fi? Check the Blue Light First",
+          "summary": "按蓝灯状态定位 F20 配网失败的环节，逐步检查 2.4 GHz、配对窗口和密码，并区分首次连接与备用电池导致的离线。",
+          "sha256": "9f034fcb44558ef916a40d4c83ff98efb2080bdae3d0a5a39042038b3ea18ef3",
+          "scheduledFor": "2027-01-11",
+          "scheduledTimezone": "America/New_York",
+          "scheduledAt": "2027-01-11T18:17:23.000Z"
+        }
+      ],
+      "approvedAt": "2026-12-26T08:58:32.633Z",
+      "confirmation": "确认 2026-12-28 这三篇",
+      "scheduleAuthorization": "Use the confirmed review dates after the four earlier approved articles, including the overdue F20 checklist."
     }
   ]
 }

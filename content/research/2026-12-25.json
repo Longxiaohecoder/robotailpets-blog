@@ -1,0 +1,106 @@
+{
+  "brand": "Robotail",
+  "verifiedAt": "2026-12-25",
+  "publicationWeek": "2026-12-28",
+  "sources": [
+    {
+      "url": "https://robotailpets.com/",
+      "title": "Robotail home",
+      "verifiedAt": "2026-12-25",
+      "type": "official",
+      "facts": [
+        "Brand catalog includes automated litter boxes and feeders."
+      ]
+    },
+    {
+      "url": "https://robotailpets.com/collections/robotail",
+      "title": "Robotail collection",
+      "verifiedAt": "2026-12-25",
+      "type": "official",
+      "facts": [
+        "Catalog overview of litter boxes and feeders, indexed snapshot only."
+      ]
+    },
+    {
+      "url": "https://robotailpets.com/products/c32",
+      "title": "Robotail C32",
+      "verifiedAt": "2026-12-25",
+      "type": "official",
+      "facts": [
+        "Open-top self-cleaning box. Open top alone does not establish entry height."
+      ]
+    },
+    {
+      "url": "https://robotailpets.com/products/c42",
+      "title": "Robotail C42",
+      "verifiedAt": "2026-12-25",
+      "type": "official",
+      "facts": [
+        "Listed as a 106 L self-cleaning litter box for large cats."
+      ]
+    },
+    {
+      "url": "https://robotailpets.com/pages/f20-user-guide",
+      "title": "Robotail F20 user guide",
+      "verifiedAt": "2026-12-25",
+      "type": "official",
+      "facts": [
+        "Manufacturer guide landing page for F20."
+      ]
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0707/2441/9802/files/f20_521.pdf?v=1785140856",
+      "title": "Robotail F20 manual, English pp. 3–4",
+      "verifiedAt": "2026-12-25",
+      "type": "official",
+      "facts": [
+        "R Feeder registration, 2.4 GHz only, three-second pairing hold, continuous blue flashing, solid blue after timeout. Check password and pairing state. On backup batteries the app shows offline and cooling and warming pause while the prior schedule continues."
+      ]
+    },
+    {
+      "url": "https://www.cats.org.uk/help-and-advice/caring-for-your-cat/elderly-cats",
+      "title": "Cats Protection | Older cats",
+      "verifiedAt": "2026-12-25",
+      "type": "independent",
+      "facts": [
+        "Low-sided trays, easy access on one floor when stairs are difficult, room to turn and dig. Record mobility changes for the vet."
+      ]
+    },
+    {
+      "url": "https://www.cats.org.uk/cats-blog/why-do-cats-try-to-cover-their-food",
+      "title": "Cats Protection | Why do cats try to cover their food?",
+      "verifiedAt": "2026-12-25",
+      "type": "independent",
+      "facts": [
+        "Food covering has multiple possible causes. Separate feeding sites, privacy and microchip-controlled access are options for competition."
+      ]
+    }
+  ],
+  "unavailable": [
+    {
+      "url": "https://robotailpets.com/products/f20",
+      "checkedAt": "2026-12-25",
+      "reason": "Page inaccessible via web reader. Excluded from evidence."
+    },
+    {
+      "url": "https://www.amazon.com/dp/B0G648Z6YL",
+      "checkedAt": "2026-12-25",
+      "reason": "Page inaccessible via web reader. Excluded from evidence."
+    },
+    {
+      "url": "https://www.amazon.com/dp/B0H2YPTF68",
+      "checkedAt": "2026-12-25",
+      "reason": "Page inaccessible via web reader. Excluded from evidence."
+    },
+    {
+      "url": "https://www.amazon.com/dp/B0FRZZ12QV",
+      "checkedAt": "2026-12-25",
+      "reason": "Only last month's indexed HTML available. Excluded from current product evidence."
+    },
+    {
+      "url": "https://www.amazon.com/stores/SafeSmartRobotail/page/02F4D9D4-25BA-42B5-B8AC-524E49F49D3D",
+      "checkedAt": "2026-12-25",
+      "reason": "Page inaccessible via web reader. Excluded from evidence."
+    }
+  ]
+}

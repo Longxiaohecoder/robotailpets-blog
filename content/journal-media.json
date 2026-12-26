@@ -1033,6 +1033,139 @@
       ],
       "origin": "AI-generated seasonal lifestyle illustration",
       "generatedAt": "2026-12-10"
+    },
+    {
+      "publicPath": "/images/journal/2026-11-12-hallway-routes.webp",
+      "width": 1500,
+      "height": 1000,
+      "origin": "AI-generated editorial lifestyle image",
+      "generatedAt": "2026-11-12",
+      "style": "Gouache illustration",
+      "categories": [
+        "Cat-Friendly Homes"
+      ],
+      "topics": [
+        "multi-cat home",
+        "room planning",
+        "separate resting spaces"
+      ],
+      "alt": "A calico crosses a hallway while a black cat rests on a sofa in another room",
+      "generationMode": "Built-in image_gen",
+      "prompt": "Create a single landscape 3:2 blog cover for Robotail Journal, a contemporary editorial magazine about life with cats in warm homes. Scene and style: hand-painted gouache editorial illustration on textured paper, wide interior cross-room view with one calico cat crossing an open hallway while a second dark cat rests well apart, palette olive, muted violet, and apricot, clean organic shapes. Strong composition at thumbnail size, visually distinct foreground and background, preserve main subjects in central 80% for responsive crop. Cats only, natural feline anatomy. No commercial pet appliances, no branded products, no logos, no readable text, no graphic overlays, no collage. Keep this one complete full-bleed image.",
+      "masterFile": "output/imagegen/library-2026-11-12/hallway-routes.png",
+      "masterSha256": "ca3a209bde0401ebb5d41a2ded014d679a1a9030cfc297fe02370cba15bed2d1",
+      "bytes": 233050,
+      "sha256": "91b17a9e7f7c21978db5084f4110d48e344397f7506103b34b981e660092dc0e",
+      "variants": [
+        {
+          "width": 640,
+          "src": "/images/journal/2026-11-12-hallway-routes-640.webp",
+          "bytes": 58644,
+          "sha256": "80b7b9da11b779d822f27563ef680bfcd83d53b935683e18040f56745c0d55e7"
+        },
+        {
+          "width": 960,
+          "src": "/images/journal/2026-11-12-hallway-routes-960.webp",
+          "bytes": 115544,
+          "sha256": "d833b7959b603002f5aacd0e7868b6ba26e44faa76e8af40ecda4fa1f906eb00"
+        },
+        {
+          "width": 1500,
+          "src": "/images/journal/2026-11-12-hallway-routes.webp",
+          "bytes": 233050,
+          "sha256": "91b17a9e7f7c21978db5084f4110d48e344397f7506103b34b981e660092dc0e"
+        }
+      ],
+      "useNote": "Lifestyle cover or inline illustration. Pair with the correct original manufacturer photograph when demonstrating a specific product."
+    },
+    {
+      "publicPath": "/images/journal/2026-11-12-feeding-corner.webp",
+      "width": 1500,
+      "height": 1000,
+      "origin": "AI-generated editorial lifestyle image",
+      "generatedAt": "2026-11-12",
+      "style": "Watercolor and colored pencil",
+      "categories": [
+        "Cat-Friendly Homes",
+        "Product Guides"
+      ],
+      "topics": [
+        "feeding station",
+        "kitchen layout",
+        "meal routine"
+      ],
+      "alt": "A cream cat lowers its head to a ceramic bowl in a sunlit kitchen nook",
+      "generationMode": "Built-in image_gen",
+      "prompt": "Create a single landscape 3:2 blog cover for Robotail Journal, a contemporary editorial magazine about life with cats in warm homes. Scene and style: soft colored-pencil and watercolor illustration, side view of a cream cat at a plain bowl in a softly lit warm kitchen nook, woven mat off to one side, lavender ceramic detail, understated linework, editorial spot art filling a landscape composition. Strong composition at thumbnail size, visually distinct foreground and background, preserve main subjects in central 80% for responsive crop. Cats only, natural feline anatomy. No commercial pet appliances, no branded products, no logos, no readable text, no graphic overlays, no collage. Keep this one complete full-bleed image.",
+      "masterFile": "output/imagegen/library-2026-11-12/feeding-corner.png",
+      "masterSha256": "76fe75d3cc50bd42587bb47813f28fb39d7b83c4be3bc1e9d8df7ec92cd03177",
+      "bytes": 280032,
+      "sha256": "ce8173f3e710ffb230710d9d54353d655a620874c14e5f6a4aca735e894da4ea",
+      "variants": [
+        {
+          "width": 640,
+          "src": "/images/journal/2026-11-12-feeding-corner-640.webp",
+          "bytes": 62478,
+          "sha256": "01c61a58fca58250e32285393de370e3e411c620d1662d7934b3c9d8bf206c58"
+        },
+        {
+          "width": 960,
+          "src": "/images/journal/2026-11-12-feeding-corner-960.webp",
+          "bytes": 132674,
+          "sha256": "5e12598c0705d5e5561439983dc233ea6e58a89dba08320e6f711e6308c78f6d"
+        },
+        {
+          "width": 1500,
+          "src": "/images/journal/2026-11-12-feeding-corner.webp",
+          "bytes": 280032,
+          "sha256": "ce8173f3e710ffb230710d9d54353d655a620874c14e5f6a4aca735e894da4ea"
+        }
+      ],
+      "useNote": "Lifestyle cover or inline illustration. Pair with the correct original manufacturer photograph when demonstrating a specific product."
+    },
+    {
+      "publicPath": "/images/journal/2026-12-03-film-reading-room.webp",
+      "width": 1536,
+      "height": 1024,
+      "origin": "AI-generated editorial lifestyle illustration",
+      "generatedAt": "2026-12-03",
+      "categories": [
+        "Cat-Friendly Homes",
+        "Life with Cats"
+      ],
+      "topics": [
+        "reading nook",
+        "stretching",
+        "small home"
+      ],
+      "alt": "A black cat stretches on an ochre rug in a mid-century reading room",
+      "generationMode": "Built-in image_gen",
+      "prompt": "Single independent wide landscape editorial blog cover (3:2 horizontal). Warm 35mm analog documentary photograph, black adult cat stretches on an ochre rug in a compact mid-century reading room, low oak bookcase, warm late afternoon natural light, believable proportions and realistic paws. One cat only, no dogs, no product or branded devices, no writing, logo, watermark, collage, border or typography. Safe editorial crop, avoid anatomy distortions. Save output 02-library.",
+      "masterFile": "output/imagegen/library-2026-12-03/film-reading-room.png",
+      "masterSha256": "a1cb0c788a0ac177d58480d487d00f733b77f7ae54954205f16fa67d29106f8b",
+      "bytes": 265860,
+      "sha256": "83795ace11ed5e8e3f698316e43ee23ed68d7e85793b04ff1c46d8d6f2494725",
+      "variants": [
+        {
+          "width": 640,
+          "src": "/images/journal/2026-12-03-film-reading-room-640.webp",
+          "bytes": 68942,
+          "sha256": "1786042b2088ec2297f2a12f005e215c128015946fbd35acee547467e25c479e"
+        },
+        {
+          "width": 960,
+          "src": "/images/journal/2026-12-03-film-reading-room-960.webp",
+          "bytes": 133726,
+          "sha256": "798d94c7ad87f5e318502ca33239837d13261daa27884f354037f1dc1ccc93e3"
+        },
+        {
+          "width": 1536,
+          "src": "/images/journal/2026-12-03-film-reading-room.webp",
+          "bytes": 265860,
+          "sha256": "83795ace11ed5e8e3f698316e43ee23ed68d7e85793b04ff1c46d8d6f2494725"
+        }
+      ],
+      "useNote": "Generic indoor-cat editorial illustration; do not present as a customer photo, product or home-safety demonstration."
     }
   ]
 }
