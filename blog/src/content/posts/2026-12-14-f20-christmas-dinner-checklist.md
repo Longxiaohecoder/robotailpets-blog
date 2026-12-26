@@ -1,19 +1,26 @@
 ---
 title: "Using the Robotail F20 on Christmas Day: A Wet-Food Checklist"
-description: "Plan the F20 around one familiar wet meal, rehearse it before Christmas Day and decide who will handle cleanup."
-pubDate: 2026-12-14
-tags: [Christmas, Robotail, Wet Food]
+description: Plan the F20 around one familiar wet meal, rehearse it before
+  Christmas Day and decide who will handle cleanup.
+pubDate: 2026-12-26T09:03:42.454Z
+tags:
+  - Christmas
+  - Robotail
+  - Wet Food
 author: Robotail Editorial Team
-draft: true
+draft: false
 category: Product Guides
 cover: /images/journal/2026-12-10-christmas-f20-family-breakfast.webp
-coverAlt: A family shares a Christmas breakfast moment with an orange cat near a Robotail F20 feeder
+coverAlt: A family shares a Christmas breakfast moment with an orange cat near a
+  Robotail F20 feeder
 sources:
   - https://robotailpets.com/products/f20
   - https://robotailpets.com/pages/f20-user-guide
   - https://cdn.shopify.com/s/files/1/0707/2441/9802/files/f20_521.pdf?v=1785140856
   - https://www.cats.org.uk/help-and-advice/caring-for-your-cat/home-and-environment/seasonal-advice/cats-at-christmas
 sourceVerifiedAt: 2026-12-11
+reviewNote: Approved batch 2026-12-14, confirmed 2026-12-11T07:53:04.075Z.
+  Product information is source-backed; not hands-on testing.
 ---
 
 A holiday meal for people can move by an hour. Your cat's usual meal can stay where it is on the clock. If you plan to use the Robotail F20, try one familiar meal before the holiday so you know who is setting it up and who will check it afterward. A one-meal rehearsal is easier to troubleshoot than several changes on the busiest day of the week.
