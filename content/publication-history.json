@@ -298,6 +298,17 @@
       "timezone": "America/New_York",
       "scheduledAt": "2026-12-22T15:43:37.000Z",
       "expeditedAt": "2026-12-26T09:02:17.681Z"
+    },
+    {
+      "date": "2026-12-29",
+      "publishedAt": "2026-12-29T21:55:22.068Z",
+      "file": "2026-12-21-new-year-fireworks-cat-room.md",
+      "title": "New Year's Eve Fireworks: Set Up a Quiet Room Your Cat Can Choose",
+      "batchId": "2026-12-21",
+      "approvedAt": "2026-12-18T07:06:36.713Z",
+      "scheduledFor": "2026-12-29",
+      "timezone": "America/New_York",
+      "scheduledAt": "2026-12-29T15:43:37.000Z"
     }
   ]
 }

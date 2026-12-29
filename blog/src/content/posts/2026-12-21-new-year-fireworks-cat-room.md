@@ -1,10 +1,14 @@
 ---
 title: "New Year's Eve Fireworks: Set Up a Quiet Room Your Cat Can Choose"
-description: Prepare a familiar retreat before dark and keep your cat's paths to essentials open as the house gets louder.
-pubDate: 2026-12-21
-tags: [New Year, Indoor Cats, Cat Care]
+description: Prepare a familiar retreat before dark and keep your cat's paths to
+  essentials open as the house gets louder.
+pubDate: 2026-12-29T21:55:22.068Z
+tags:
+  - New Year
+  - Indoor Cats
+  - Cat Care
 author: Robotail Editorial Team
-draft: true
+draft: false
 category: Cat-Friendly Homes
 cover: /images/journal/2026-12-10-christmas-c42-christmas-window.webp
 coverAlt: Two adults sit with a tabby by a winter window, with a C42 nearby
@@ -13,6 +17,8 @@ sources:
   - https://www.cats.org.uk/help-and-advice/cat-behaviour/cats-hiding
   - https://robotailpets.com/products/c42
 sourceVerifiedAt: 2026-12-18
+reviewNote: Approved batch 2026-12-21, confirmed 2026-12-18T07:06:36.713Z.
+  Product information is source-backed; not hands-on testing.
 ---
 
 Walk through your home before dusk and look for the place your cat already chooses when the house is busy. It may be the back of a bedroom, a space under a chair or a familiar box. Start there. A room that looks quiet to you can be harder for your cat to reach if the normal route goes past the television, the front door or a crowd waiting for midnight.
