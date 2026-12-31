@@ -1,18 +1,25 @@
 ---
-title: "After the Holidays, Put Your Cat's Day Back Together One Habit at a Time"
-description: Restore your cat's usual meals and clear familiar routes before changing anything else after a busy holiday.
-pubDate: 2026-12-21
-tags: [Holiday, Indoor Cats, Daily Routines]
+title: After the Holidays, Put Your Cat's Day Back Together One Habit at a Time
+description: Restore your cat's usual meals and clear familiar routes before
+  changing anything else after a busy holiday.
+pubDate: 2026-12-31T22:46:10.967Z
+tags:
+  - Holiday
+  - Indoor Cats
+  - Daily Routines
 author: Robotail Editorial Team
-draft: true
+draft: false
 category: Life with Cats
 cover: /images/journal/2026-12-10-christmas-f20-holiday-handover.webp
-coverAlt: An older couple and their gray tabby share a quiet moment in a holiday kitchen near an F20
+coverAlt: An older couple and their gray tabby share a quiet moment in a holiday
+  kitchen near an F20
 sources:
   - https://www.cats.org.uk/help-and-advice/cat-behaviour/cat-stress
   - https://www.cats.org.uk/help-and-advice/cat-behaviour/cats-hiding
   - https://robotailpets.com/pages/f20-user-guide
 sourceVerifiedAt: 2026-12-18
+reviewNote: Approved batch 2026-12-21, confirmed 2026-12-18T07:06:36.713Z.
+  Product information is source-backed; not hands-on testing.
 ---
 
 After the guests leave, the house can feel familiar to you before it feels familiar to your cat. A chair is still in the hallway, an unfamiliar blanket is on the usual bed, and the person who handled breakfast may be sleeping in. Focus on restoring a few parts of the day that your cat already knows. An ordinary breakfast can be a better starting point than a complete reset of the room.
